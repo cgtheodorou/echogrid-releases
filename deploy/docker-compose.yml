@@ -14,6 +14,9 @@ services:
       - ${APNS_P8_PATH:-/dev/null}:/secrets/apns-auth-key.p8:ro
     environment:
       - EchoGrid__ServerName=Echo Grid
+      # Loopback only: Caddy and LiveKit's webhook reach it there, and under
+      # network_mode: host the image's default would put plain HTTP on every interface.
+      - ASPNETCORE_URLS=http://127.0.0.1:5162
 
       # --- Auth binding (required) ---
       # The address users type into the connect form (with the port if not 443);

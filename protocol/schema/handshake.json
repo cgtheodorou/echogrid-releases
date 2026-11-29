@@ -98,6 +98,7 @@
             "bad_hello",
             "bad_signature",
             "bad_password",
+            "bad_nickname",
             "nickname_taken",
             "banned",
             "rate_limited",

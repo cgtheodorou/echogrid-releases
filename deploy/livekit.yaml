@@ -11,6 +11,10 @@
 # Both values must match the EchoGrid__LiveKit__Api* env in docker-compose.yml.
 
 port: 7880
+# Signaling and the RoomService API are reached through Caddy and by echogrid over
+# loopback; this keeps 7880 off the public interfaces. The RTC ports below are unaffected.
+bind_addresses:
+  - 127.0.0.1
 
 rtc:
   tcp_port: 7881
