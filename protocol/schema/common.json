@@ -54,7 +54,9 @@
         "width":        { "type": ["integer", "null"], "minimum": 1 },
         "height":       { "type": ["integer", "null"], "minimum": 1 },
         "title":        { "type": ["string", "null"], "maxLength": 256 },
-        "provider":     { "type": ["string", "null"], "maxLength": 64 }
+        "provider":     { "type": ["string", "null"], "maxLength": 64 },
+        "description":  { "type": ["string", "null"], "maxLength": 500 },
+        "authorName":   { "type": ["string", "null"], "maxLength": 100, "description": "Who published a linked video (a YouTube channel)." }
       }
     },
     "channelInfo": {
